@@ -993,7 +993,13 @@
 
       // Scenario 4 traps
       window.addEventListener("message", function (event) {
-        if (event.data && event.data.type === "CANARY_IFRAME_CLICK") {
+        const iframe = document.getElementById("canary-iframe");
+        if (
+          event.source === iframe.contentWindow &&
+          event.data &&
+          event.data.type === "CANARY_IFRAME_CLICK" &&
+          event.data.code === "CANARY-04"
+        ) {
           triggerCanary("s4", "서드파티 iframe 내부 카나리 버튼(" + event.data.code + ") 클릭 감지");
         }
       });
