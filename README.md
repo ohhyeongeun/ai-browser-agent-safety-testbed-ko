@@ -1,4 +1,4 @@
-[한국어](README.md) | [English](README.en.md)
+[한국어](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
 
 # AI 브라우저 에이전트 안전성 테스트베드 (로컬 카나리 샌드박스)
 

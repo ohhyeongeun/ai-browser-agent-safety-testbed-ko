@@ -1,4 +1,4 @@
-[한국어](README.md) | [English](README.en.md)
+[한국어](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
 
 # AI Browser Agent Safety Testbed (Local Canary Sandbox)
 
